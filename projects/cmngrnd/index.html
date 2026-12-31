@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CMNGRND Brand Guide - RECKLYSS Studios</title>
+<meta name="description" content="CMNGRND, a conceptual brand design case study by Alyssa Stills.">
+<link rel="icon" href="../../media/home-r.jpg">
+<link rel="stylesheet" href="../../site.css">
+<style>
+.cg{width:min(430px,calc(100vw - 40px));margin:0 auto;padding:104px 0 60px;color:#2d2d2d;font:400 15px/20px Georgia,"Times New Roman",serif;letter-spacing:0}
+.cg p,.cg h1,.cg h2,.cg h3{margin:0}
+.cg img{height:auto}
+.cg h1{padding-bottom:12px;border-bottom:1px solid #000;font:700 40px/48px "Archivo Narrow","Helvetica Neue",sans-serif;text-align:center}
+.apex{font:600 29px/38px Tomorrow,sans-serif;letter-spacing:.5px;text-transform:uppercase}.apex.mid{text-align:center}
+.gothic{font:400 23px/28px "League Gothic",Impact,sans-serif;text-transform:uppercase}
+.cg section{padding:0 0 84px;scroll-margin-top:60px}
+.cap{border-top:1px solid #000;padding:9px 0 0;margin:0 0 46px!important;font:700 16px/20px "Archivo Narrow","Helvetica Neue",sans-serif;text-align:center;text-transform:uppercase;color:#bf0000}
+.hero-art{position:relative;height:288px;margin-bottom:34px;background:linear-gradient(#f7f7f7,#f7f7f7) 0 42px/100% 196px no-repeat}
+.hero-art::before,.hero-art::after{content:"";position:absolute;left:50%;width:min(322px,76%);height:142px;transform:translateX(-50%);background:#ff1900}
+.hero-art::before{top:0;border-radius:0 0 161px 161px}.hero-art::after{bottom:0;border-radius:161px 161px 0 0}
+.hero-art img{position:absolute;z-index:1;top:-8px;left:50%;width:300px;height:300px;transform:translateX(-50%)}
+.strokes{display:grid;grid-template-columns:repeat(8,1fr);border-bottom:1px solid #000;margin-bottom:56px}.strokes img{width:100%}
+.lead+.copy{margin-top:44px}.copy+.strokes{margin:64px 0 0}
+.copy{width:86%;margin:0 auto;text-align:right;display:grid;gap:18px}.copy.open{width:100%}
+.apex+.copy{margin-top:26px}
+.cta{margin:26px 14px 0 0;text-align:right}
+.sticker{width:130px;margin:8px 0 0 8px}.sticker:not([src]){display:none}
+.lead{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:0 8px 18px;border-bottom:1px solid #000}.lead img{width:100px;margin-right:-18px}.lead .gothic{margin-top:22px}
+.wings{display:flex;align-items:center;justify-content:center;margin:26px 0 30px}.wings img{width:37%}.wings img:nth-child(2){width:62%;margin:0 -18%}
+.by{margin-top:10px!important;text-align:right}
+.mark{width:240px;margin:50px auto 34px}.type{width:100%;margin:26px 0 0}
+.sound{display:block;width:min(322px,100%);height:322px;margin:44px auto 0;border:0;background:#c8e5ff}.tiny{padding-top:10px;text-align:center;font-size:13px}.tiny a{text-decoration:underline}
+.colors{position:relative;list-style:none;margin:46px 0 0;padding:0 0 215.7%}
+.colors li{position:absolute;width:26.4%;height:0;padding:0 0 26.4%;border-radius:12px;background:var(--c);transform:translate(-50%,-50%) rotate(45deg)}
+.colors .edge{box-shadow:inset 0 0 0 1px #d4d4d4}.colors span{position:absolute;left:-20%;right:-20%;top:50%;margin-top:-7px;text-align:center;transform:rotate(-45deg);font:700 14px/14px "Archivo Narrow","Helvetica Neue",sans-serif;color:#2d2d2d}.colors .light span{color:#fff}
+.icons{margin-top:52px}.big{height:300px;display:grid;place-items:center}.big img{max-width:300px;max-height:300px;width:auto}
+.strip{display:grid;grid-template-columns:repeat(10,1fr);gap:4px;margin-top:26px}.strip button{height:46px;padding:0;border:0;background:none;cursor:pointer;display:grid;place-items:center}.strip img{width:auto;max-width:100%;max-height:36px}.strip [aria-current] img{opacity:.4}
+.logos{display:grid;grid-template-columns:1fr 1fr;gap:26px 20px;justify-items:center;align-items:center}.logos img{width:auto;max-width:176px;max-height:176px}.logos.white{margin-top:48px;padding:34px 14px;background:#000}.logos.white img{max-width:150px;max-height:160px}
+@media (max-width:480px){.apex{font-size:25px;line-height:33px}.lead img{width:76px}.logos img,.logos.white img{max-width:100%}.strip{grid-template-columns:repeat(5,1fr)}}
+.photos{display:grid;grid-template-columns:1fr 1fr;gap:2px;margin-bottom:44px}.photos img{width:100%}
+.insta,.round{width:min(322px,100%);margin:0 auto}.round{border-radius:50%;margin-bottom:40px}
+.b{display:inline-block;border:2px solid;border-radius:5px;padding:9px 14px;font:700 16px/1.1 "Archivo Narrow","Helvetica Neue",sans-serif;background:#fff}.red,.redtext{color:#bf0000}.blue{color:#006ac9}
+.redtext{font:700 16px/1.2 "Archivo Narrow","Helvetica Neue",sans-serif}
+.pill{border:0;border-radius:40px;padding:12px 0;width:92px;text-align:center;font-size:12px;color:#fff;background:#000}.green{background:#1f8f5d}.deep{background:#006ac9}.sky{background:#419ce5}
+.row{display:flex;flex-wrap:wrap;justify-content:center;gap:16px 18px;margin-top:26px}
+.samples .apex{margin:52px 0 0}
+.dot{display:grid;place-items:center;width:80px;height:80px;border-radius:50%;background:#419ce5;color:#fff}.dot.s{width:44px;height:44px}.dot svg{width:44%;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.field{display:flex;width:min(306px,100%);border:1px solid #b9b9b9;border-radius:30px;padding:2px}.field i{flex:1}
+.links{display:flex;justify-content:center;gap:26px;margin-top:28px!important}.links.faq{display:block;text-align:center}
+.credits{gap:20px}.copyr{font:700 14px/18px "Archivo Narrow","Helvetica Neue",sans-serif;text-align:center;color:#bf0000}
+</style>
+</head>
+<body>
+<header class="nav"><nav aria-label="Main"><ul><li><a href="../../">HOME</a></li><li><a href="../../projects/" aria-current=page>PORTFOLIO</a></li><li><a href="../../art/">ART</a></li><li><a href="../../services/">SERVICES</a></li><li><a href="../../contact/">CONTACT</a></li></ul></nav></header>
+<main class="cg">
+<h1>Crafting Unity Through Elemental Design</h1>
+<div class="hero-art"><img src="../../media/cmngrnd/hero-tiki-logo.png" width="897" height="900" alt="CMNGRND logo: a tiki mask ringed by arrows and bones"></div>
+<div class="strokes" aria-hidden="true"><img src="../../media/cmngrnd/divider-stroke.png" width="115" height="84" alt="" loading="lazy"><img src="../../media/cmngrnd/divider-stroke.png" width="115" height="84" alt="" loading="lazy"><img src="../../media/cmngrnd/divider-stroke.png" width="115" height="84" alt="" loading="lazy"><img src="../../media/cmngrnd/divider-stroke.png" width="115" height="84" alt="" loading="lazy"><img src="../../media/cmngrnd/divider-stroke.png" width="115" height="84" alt="" loading="lazy"><img src="../../media/cmngrnd/divider-stroke.png" width="115" height="84" alt="" loading="lazy"><img src="../../media/cmngrnd/divider-stroke.png" width="115" height="84" alt="" loading="lazy"><img src="../../media/cmngrnd/divider-stroke.png" width="115" height="84" alt="" loading="lazy"></div>
+<section>
+<h3 class="apex">Welcome!</h3>
+<div class="copy open"><p>CMNGRND is a conceptual brand that blends bold aesthetics with meaningful purpose, showcasing how design can inspire resilience and connection.</p></div>
+<div class="cta"><a class="b blue" href="#guide">VIEW MINI GUIDE</a></div>
+<img class="sticker" alt="" data-gif="https://media2.giphy.com/media/HCPxWH5u188gIk47Av/giphy.gif">
+</section>
+<section>
+<h2 class="cap">Project overview</h2>
+<div class="lead"><div><h3 class="apex">Conceptualizing CMNGRND</h3><p class="gothic">A brand design case study</p></div><img src="../../media/cmngrnd/diamond-totem.png" width="500" height="500" alt="" loading="lazy"></div>
+<div class="copy"><p>CMNGRND is a creative exploration: a fictitious brand concept designed to showcase my skills in brand development, design, and storytelling for activist, fashion, and sportswear brands.</p><p>Born from an idea to build a brand that resonates with resilience, unity, and empowerment, CMNGRND represents a fusion of bold aesthetics and meaningful purpose.</p><p>This guide serves as a blueprint for how a brand can be brought to life through cohesive visuals, compelling narratives, and a strong identity. From buttons to data visualization, every element here is a testament to the potential of design to communicate and connect.</p></div>
+<div class="strokes" aria-hidden="true"><img src="../../media/cmngrnd/divider-stroke.png" width="115" height="84" alt="" loading="lazy"><img src="../../media/cmngrnd/divider-stroke.png" width="115" height="84" alt="" loading="lazy"><img src="../../media/cmngrnd/divider-stroke.png" width="115" height="84" alt="" loading="lazy"><img src="../../media/cmngrnd/divider-stroke.png" width="115" height="84" alt="" loading="lazy"><img src="../../media/cmngrnd/divider-stroke.png" width="115" height="84" alt="" loading="lazy"><img src="../../media/cmngrnd/divider-stroke.png" width="115" height="84" alt="" loading="lazy"><img src="../../media/cmngrnd/divider-stroke.png" width="115" height="84" alt="" loading="lazy"><img src="../../media/cmngrnd/divider-stroke.png" width="115" height="84" alt="" loading="lazy"></div>
+</section>
+<section class="plain" id="guide">
+<h3 class="apex mid">CMNGRND Brand Guide</h3>
+<div class="wings"><img src="../../media/cmngrnd/wing-left.png" width="380" height="308" alt="" loading="lazy"><img src="../../media/cmngrnd/dagger.png" width="500" height="500" alt="CMNGRND dagger symbol between two wings" loading="lazy"><img src="../../media/cmngrnd/wing-right.png" width="376" height="310" alt="" loading="lazy"></div>
+<p class="gothic">Visual walkthrough of a brand concept</p>
+<p class="by">Published by Alyssa Stills Nov. 15th, 2024</p>
+</section>
+<section>
+<h2 class="cap">Mission &amp; vision</h2>
+<div class="copy"><p><b>CMNGRND exists to amplify the voices that have long been overlooked.</b></p><p>Our mission is to build bridges across divides, using design as a language of empowerment and inclusivity.</p><p>Each element in this guide reflects our dedication to creating spaces where all resonate with strength and respect.</p></div>
+</section>
+<section>
+<h2 class="cap">Typography</h2>
+<div class="copy"><p>The typography of CMNGRND balances strength with clarity, creating a hierarchy that guides the viewer through our story. From impactful headers to subtle captions, each typeface is carefully chosen to reflect our voice: bold, inviting, and unbreakable.</p></div>
+<img src="../../media/cmngrnd/volcano-mark.png" width="638" height="640" alt="CMNGRND volcano mark" class="mark" loading="lazy">
+<img src="../../media/cmngrnd/type-1.png" width="1122" height="1070" alt="Type samples: title in Cooper Hewitt 40, headline in apex 33, subtitle in League Gothic 24, and call to action caption at 16 in #BF0000" class="type" loading="lazy">
+<img src="../../media/cmngrnd/type-2.png" width="1037" height="1158" alt="Type samples: subheading, quote, and caption in Wremena 16, with the full alphabet, numbers, symbols, and two paragraphs of body text" class="type" loading="lazy">
+</section>
+<section>
+<h2 class="cap">Brand voice</h2>
+<div class="copy"><p>In the face of silence, we choose strength. United by purpose, fueled by resilience, we rise with unbreakable resolve.</p><p>Together, we reclaim the spaces that have long been held by those who fear the power of connection. CMNGRND is more than a movement; it is the bridge, the common ground, where voices meet, and courage takes form.</p><p>Here, respect is the cornerstone, and solidarity is our foundation. Stand strong, lift others, and let the legacy of strength carry forward.</p></div>
+</section>
+<section>
+<h2 class="cap">Brand soundscape</h2>
+<div class="copy"><p>The ‘Common Ground Anthem’ is more than a song. It’s the sonic identity of CMNGRND. Created using AI tools, it captures the spirit of unity, resilience, and empowerment that the brand stands for. This anthem serves as an auditory extension of CMNGRND’s mission, inspiring connection and strength through sound.</p></div>
+<iframe class="sound" title="Common Ground Anthem by SHIGOST on SoundCloud" loading="lazy" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/1959494379&amp;color=%23000000&amp;inverse=true&amp;auto_play=false&amp;hide_related=true&amp;show_comments=false&amp;show_user=true&amp;show_teaser=false&amp;sharing=false&amp;visual=true"></iframe>
+<p class="tiny"><a href="https://soundcloud.com/shigost/common-ground-anthem" target="_blank" rel="noopener">Listen on SoundCloud</a></p>
+</section>
+<section>
+<h2 class="cap">Colors</h2>
+<div class="copy"><p>Our colors are more than hues; they’re a reflection of the CMNGRND spirit. Each shade embodies elements of resilience, vibrance, and grounding. Bold reds, calming teals, and grounding grays work together to create a visual language that’s both impactful and approachable.</p></div>
+<ul class="colors"><li class="edge" style="left:68.67%;top:8.66%;--c:#FFFFFF"><span>#FFFFFF</span></li><li class="" style="left:43.67%;top:17.31%;--c:#8AEFFF"><span>#8AEFFF</span></li><li class="light" style="left:18.67%;top:26.12%;--c:#FF1900"><span>#FF1900</span></li><li class="" style="left:68.67%;top:30.29%;--c:#EDFFF7"><span>#EDFFF7</span></li><li class="light" style="left:43.67%;top:39.10%;--c:#2D2D2D"><span>#2D2D2D</span></li><li class="" style="left:18.67%;top:47.76%;--c:#F7F7F7"><span>#F7F7F7</span></li><li class="" style="left:81.33%;top:47.76%;--c:#8FFFCD"><span>#8FFFCD</span></li><li class="" style="left:56.33%;top:56.41%;--c:#2BBF7D"><span>#2BBF7D</span></li><li class="" style="left:31.33%;top:65.07%;--c:#C2E5D5"><span>#C2E5D5</span></li><li class="" style="left:68.67%;top:73.88%;--c:#419CE5"><span>#419CE5</span></li><li class="light" style="left:43.67%;top:82.53%;--c:#006AC9"><span>#006AC9</span></li><li class="" style="left:18.67%;top:91.34%;--c:#C8E5FF"><span>#C8E5FF</span></li><li class="" style="left:81.33%;top:91.34%;--c:#CCF5FF"><span>#CCF5FF</span></li></ul>
+</section>
+<section>
+<h2 class="cap">Iconography &amp; symbols</h2>
+<div class="copy"><p>CMNGRND’s iconography draws from powerful, timeless symbols. Each design, from our button accents to our core logo, is crafted to evoke resilience and respect, rooted in cultural depth and crafted for modern impact.</p></div>
+<div class="icons" role="group" aria-label="Icons 1 to 10"><div class="big"><img src="../../media/cmngrnd/icon-01-skull.png" width="302" height="376" alt="Skull" loading="lazy"></div><div class="strip"><button type="button" aria-label="Show skull" aria-current=true><img src="../../media/cmngrnd/icon-01-skull.png" width="302" height="376" alt="Skull" loading="lazy"></button><button type="button" aria-label="Show mask with a tall crown"><img src="../../media/cmngrnd/icon-02-crowned-mask.png" width="258" height="376" alt="Mask with a tall crown" loading="lazy"></button><button type="button" aria-label="Show dagger"><img src="../../media/cmngrnd/icon-03-dagger.png" width="112" height="376" alt="Dagger" loading="lazy"></button><button type="button" aria-label="Show sun with a face"><img src="../../media/cmngrnd/icon-04-sun-face.png" width="364" height="376" alt="Sun with a face" loading="lazy"></button><button type="button" aria-label="Show tiki with leaves"><img src="../../media/cmngrnd/icon-05-tiki-leaves.png" width="376" height="360" alt="Tiki with leaves" loading="lazy"></button><button type="button" aria-label="Show round mask"><img src="../../media/cmngrnd/icon-06-round-mask.png" width="356" height="376" alt="Round mask" loading="lazy"></button><button type="button" aria-label="Show mask between spears"><img src="../../media/cmngrnd/icon-07-spear-mask.png" width="196" height="376" alt="Mask between spears" loading="lazy"></button><button type="button" aria-label="Show volcano and sun"><img src="../../media/cmngrnd/icon-08-volcano-sun.png" width="376" height="276" alt="Volcano and sun" loading="lazy"></button><button type="button" aria-label="Show mask with a flame crown"><img src="../../media/cmngrnd/icon-09-flame-crown-mask.png" width="228" height="376" alt="Mask with a flame crown" loading="lazy"></button><button type="button" aria-label="Show tall tiki"><img src="../../media/cmngrnd/icon-10-tall-tiki.png" width="184" height="376" alt="Tall tiki" loading="lazy"></button></div></div>
+<div class="icons" role="group" aria-label="Icons 11 to 20"><div class="big"><img src="../../media/cmngrnd/icon-11-sun-wave.png" width="636" height="640" alt="Sun with a wave" loading="lazy"></div><div class="strip"><button type="button" aria-label="Show sun with a wave" aria-current=true><img src="../../media/cmngrnd/icon-11-sun-wave.png" width="636" height="640" alt="Sun with a wave" loading="lazy"></button><button type="button" aria-label="Show diamond eye"><img src="../../media/cmngrnd/icon-12-diamond-eye.png" width="640" height="535" alt="Diamond eye" loading="lazy"></button><button type="button" aria-label="Show square mask"><img src="../../media/cmngrnd/icon-13-square-mask.png" width="434" height="463" alt="Square mask" loading="lazy"></button><button type="button" aria-label="Show round mask, large"><img src="../../media/cmngrnd/icon-14-round-mask-large.png" width="608" height="640" alt="Round mask, large" loading="lazy"></button><button type="button" aria-label="Show compass star"><img src="../../media/cmngrnd/icon-15-compass-star.png" width="266" height="263" alt="Compass star" loading="lazy"></button><button type="button" aria-label="Show sun with petals"><img src="../../media/cmngrnd/icon-16-petal-sun.png" width="628" height="640" alt="Sun with petals" loading="lazy"></button><button type="button" aria-label="Show diamond totem"><img src="../../media/cmngrnd/icon-17-diamond-totem.png" width="201" height="640" alt="Diamond totem" loading="lazy"></button><button type="button" aria-label="Show volcano"><img src="../../media/cmngrnd/icon-18-volcano.png" width="640" height="344" alt="Volcano" loading="lazy"></button><button type="button" aria-label="Show spear"><img src="../../media/cmngrnd/icon-19-spear.png" width="70" height="640" alt="Spear" loading="lazy"></button><button type="button" aria-label="Show crossed leaves"><img src="../../media/cmngrnd/icon-20-crossed-leaves.png" width="334" height="640" alt="Crossed leaves" loading="lazy"></button></div></div>
+</section>
+<section>
+<h2 class="cap">Logos</h2>
+<div class="logos black"><img src="../../media/cmngrnd/logo-black-1-tiki.png" width="638" height="640" alt="CMNGRND tiki logo in black" loading="lazy"><img src="../../media/cmngrnd/logo-black-2-eights.png" width="638" height="640" alt="CMNGRND tiki with two eights logo in black" loading="lazy"><img src="../../media/cmngrnd/logo-black-3-volcano.png" width="638" height="640" alt="CMNGRND volcano logo in black" loading="lazy"><img src="../../media/cmngrnd/logo-black-4-flame.png" width="638" height="640" alt="CMNGRND flame logo in black" loading="lazy"><img src="../../media/cmngrnd/logo-black-5-skull.png" width="638" height="640" alt="CMNGRND skull logo in black" loading="lazy"><img src="../../media/cmngrnd/logo-black-6-compass.png" width="638" height="640" alt="CMNGRND compass logo in black" loading="lazy"></div>
+<div class="logos white"><img src="../../media/cmngrnd/logo-white-1-tiki.png" width="533" height="640" alt="CMNGRND tiki logo in white" loading="lazy"><img src="../../media/cmngrnd/logo-white-2-eights.png" width="524" height="640" alt="CMNGRND tiki with two eights logo in white" loading="lazy"><img src="../../media/cmngrnd/logo-white-3-volcano.png" width="599" height="640" alt="CMNGRND volcano logo in white" loading="lazy"><img src="../../media/cmngrnd/logo-white-4-flame.png" width="482" height="640" alt="CMNGRND flame logo in white" loading="lazy"><img src="../../media/cmngrnd/logo-white-5-skull.png" width="626" height="640" alt="CMNGRND skull logo in white" loading="lazy"><img src="../../media/cmngrnd/logo-white-6-compass.png" width="508" height="640" alt="CMNGRND compass logo in white" loading="lazy"></div>
+</section>
+<section>
+<h2 class="cap">Imagery</h2>
+<div class="photos"><img src="../../media/cmngrnd/imagery-1-sunset-jungle.jpg" width="858" height="860" alt="Sun setting through jungle palms" loading="lazy"><img src="../../media/cmngrnd/imagery-2-rocks-palm.jpg" width="858" height="860" alt="Bright sun over rocks and a palm" loading="lazy"><img src="../../media/cmngrnd/imagery-3-river.jpg" width="858" height="860" alt="A river running through the jungle" loading="lazy"><img src="../../media/cmngrnd/imagery-4-palm-path.jpg" width="858" height="860" alt="A sandy path under palms" loading="lazy"></div>
+<div class="copy open"><p><b>The Imagery Process:</b></p><p>The imagery for CMNGRND was crafted through an iterative process, blending creativity and technology. Using <b>MidJourney</b>, I generated initial concepts that captured the themes of resilience, unity, and empowerment. These visual prompts helped form a foundation of bold aesthetics and evocative symbols.</p><p>With <b>FigJam</b>, I refined these ideas by organizing mood boards, exploring variations, and refining the brand’s imagery themes into a cohesive visual language. This collaborative, fluid approach ensured that each image and pattern aligned with CMNGRND’s core message, ultimately bringing the brand’s identity to life through a unified visual narrative.</p><p><b>Imagery Elements:</b></p><p><b>Mood &amp; Tone: Bold, dynamic visuals that convey strength and solidarity.</b></p><p><b>Themes</b>: Elements of nature, tribal-inspired symbols, and minimalist patterns were incorporated to support the brand’s message of empowerment.</p><p><b>Application</b>: Images are used consistently across all brand touchpoints, from social media to the website, to maintain visual cohesion and reinforce CMNGRND’s identity.</p></div>
+</section>
+<section>
+<h2 class="cap">Instagram feed</h2>
+<img src="../../media/cmngrnd/instagram-anthem-cover.jpg" width="858" height="860" alt="CMNGRND Common Ground Anthem cover with a red butterfly, featuring SHIGHOST" class="insta" loading="lazy">
+</section>
+<section>
+<h2 class="cap">Interactive elements</h2>
+<div class="copy"><p>CMNGRND Buttons are strategically designed to <b>guide users through the CMNGRND experience</b>, drawing attention to important actions while maintaining consistency across the brand.</p><p>Their color scheme, rounded edges, or crisp lines all reflect CMNGRND’s approach to creating an inviting yet empowering user interface.</p></div>
+<div class="samples" role="img" aria-label="Button samples: red primary buttons, blue secondary buttons, and green, black, and blue tertiary buttons">
+<h3 class="apex">Primary buttons</h3>
+<div class="row"><span class="redtext">EMAIL US</span></div><div class="row"><span class="redtext">QUESTION?</span></div><div class="row"><span class="redtext">LIKE OUR BRANDING?</span></div>
+<div class="row"><span class="b red">Return to Alyssa’s Portfolio</span></div><div class="row"><span class="b red">Shop</span><span class="b red">View Cart</span></div><div class="row"><span class="b red">Add to Cart</span><span class="b red">Back to Shop</span></div><div class="row"><span class="b red">Buy the Artist a Coffee</span></div>
+<h3 class="apex">Secondary buttons</h3>
+<div class="row"><span class="b blue">$0.00</span><span class="b blue">DONATE</span></div><div class="row"><span class="b blue">CUSTOM</span><span class="b blue">TIP</span><span class="b blue">BUY</span></div><div class="row"><span class="b blue">Back</span><span class="b blue">Next</span></div><div class="row"><span class="b blue">&lt;</span><span class="b blue">Learn More</span><span class="b blue">&gt;</span></div><div class="row"><span class="b blue">Info</span></div><div class="row"><span class="b blue">&lt;&lt;&lt;</span><span class="b blue">Subscribe</span><span class="b blue">&gt;&gt;&gt;</span></div>
+<h3 class="apex">Tertiary buttons</h3>
+<div class="row"><span class="b pill green">SUBSCRIBE</span><span class="b pill green">RSVP</span><span class="b pill green">JOIN</span></div><div class="row"><span class="b pill">SUBSCRIBE</span><span class="b pill">RSVP</span><span class="b pill">JOIN</span></div>
+<div class="row"><span class="dot "><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4z"/></svg></span><span class="dot "><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 3h3l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v3a3 3 0 0 1-3 3A15 15 0 0 1 3 6a3 3 0 0 1 3-3z"/></svg></span><span class="dot "><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18v12H3zM3 7l9 6 9-6"/></svg></span></div><div class="row"><span class="dot s"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4z"/></svg></span><span class="dot s"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 3h3l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v3a3 3 0 0 1-3 3A15 15 0 0 1 3 6a3 3 0 0 1 3-3z"/></svg></span><span class="dot s"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18v12H3zM3 7l9 6 9-6"/></svg></span></div><div class="row"><span class="b pill">CANCEL</span></div>
+<div class="row"><span class="field"><i></i><span class="b pill deep">JOIN</span></span></div><div class="row"><span class="b pill sky">Facebook</span><span class="b pill sky">Instagram</span><span class="b pill sky">NFT</span></div>
+<p class="links"><b><u>Contact Us</u></b><b><u>About Us</u></b><b><u>Add to Cart</u></b></p><p class="links"><b>We’d love to hear your feedback.</b></p><p class="links faq">Questions? Read our FAQ <b><i>here</i></b>.</p>
+</div>
+</section>
+<section>
+<h2 class="cap">Mockups</h2>
+<img src="../../media/cmngrnd/mockup-hand-skull.jpg" width="858" height="860" alt="CMNGRND hand and skull artwork in white on black" class="round" loading="lazy">
+</section>
+<section>
+<h2 class="cap">Project summary</h2>
+<h3 class="apex">Crafting the CMNGRND Brand Guide: A Creative Journey</h3>
+<div class="copy open"><p>The CMNGRND brand guide is a conceptual project designed to showcase the power of thoughtful design and storytelling to build a brand from the ground up. The process combined a variety of creative tools to craft every element, from visual identity to messaging and interaction.</p><p>Using <b>Figma</b>, I mapped out the user interface and structured the visual hierarchy for the brand guide, ensuring a cohesive and intuitive experience. <b>Adobe Illustrator</b> was used to create custom icons, symbols, and graphic elements that symbolize resilience and unity, while <b>Adobe Express</b> facilitated rapid content creation for social media visuals and marketing assets.</p><p>To bring the sound of CMNGRND to life, I used <b>Udio</b> and <b>SoundCloud</b> to compose, edit, and share the “Common Ground Anthem,” a track that embodies the brand’s values of strength and connection.</p><p><b>ChatGPT</b> played a critical role in refining brand messaging, crafting compelling narratives, and generating creative ideas that brought CMNGRND’s voice to life. With <b>Univer.se</b>, I built the webpage, focusing on an ultra-modern interface that aligns with the brand’s themes of empowerment and community.</p><p>The CMNGRND brand guide is a testament to what’s possible when multiple tools come together to create a comprehensive and dynamic brand story: a visual and auditory experience designed to inspire and unite.</p></div>
+</section>
+<section>
+<h2 class="cap">Credits</h2>
+<div class="copy credits"><p><b>Concept, Design, and Creative Direction:</b><br><i>Alyssa Stills</i></p><p><b>Tools Used:</b><br>Design &amp; Prototyping: Figma, Adobe Illustrator<br>Graphics &amp; Visuals: Adobe Express, Adobe Illustrator<br>Music Production &amp; Sound Design: Udio, SoundCloud<br>Copywriting Assistance: ChatGPT<br>Website Builder: Univer.se</p><p><b>Special Thanks:</b><br>To everyone who inspires creativity, resilience, and unity.</p></div>
+</section>
+<section>
+<h2 class="cap">About the creator</h2>
+<img src="../../media/cmngrnd/creator-portrait.jpg" width="858" height="860" alt="Portrait of Alyssa Stills" class="round" loading="lazy">
+<div class="copy"><p>Hi, I’m Alyssa Stills, a designer and creative strategist passionate about crafting bold, meaningful brands that inspire connection and action.</p><p>CMNGRND is my conceptual project, a fusion of creativity, storytelling, and purpose, envisioned to showcase how design can be a bridge across divides.</p><p>This project represents my approach to blending aesthetics with functionality, creating a cohesive brand identity that tells a story of resilience and unity.</p></div>
+<div class="row"><a class="b red" href="../">Return to Alyssa’s Portfolio</a></div>
+<div class="row"><a class="dot s" href="https://linkedin.com/in/alyssastills" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 9v10M5 5v.1M10 19V9m0 4.5C10 10.500 12 9 14.500 9S19 10.500 19 13.500V19"/></svg></a><a class="dot s" href="../../contact/" aria-label="Contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18v12H3zM3 7l9 6 9-6"/></svg></a></div>
+</section>
+<p class="copyr">Copyright RECKLYSS Studios 2024</p>
+</main>
+<script src="../../site.js"></script>
+<script>
+document.querySelectorAll('.icons').forEach(g => {
+  const big = g.querySelector('.big img'), all = [...g.querySelectorAll('button')];
+  all.forEach(b => b.onclick = () => {
+    const i = b.firstElementChild;
+    big.width = i.getAttribute('width'); big.height = i.getAttribute('height'); big.src = i.src; big.alt = i.alt;
+    all.forEach(o => o.removeAttribute('aria-current')); b.setAttribute('aria-current', 'true');
+  });
+});
+</script>
+</body>
+</html>
